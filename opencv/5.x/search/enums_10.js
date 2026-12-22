@@ -1,0 +1,19 @@
+var searchData=
+[
+  ['ratecontrolmode_0',['RateControlMode',['../d1/d8b/structcv_1_1gapi_1_1oak_1_1EncoderConfig.html#a6db9a528e7bf33af64482a43795f463f',1,'cv::gapi::oak::EncoderConfig']]],
+  ['rectanglesintersecttypes_1',['RectanglesIntersectTypes',['../d9/ded/group__geometry__shape.html#gaaf0eb9e10bd5adcbd446cd31fea2db68',1,'cv']]],
+  ['reducetype_2',['ReduceType',['../d0/dc6/classcv_1_1dnn_1_1Reduce2Layer.html#a595fc5c11802848837de6c6e17d0be48',1,'cv::dnn::Reduce2Layer']]],
+  ['reducetypes_3',['ReduceTypes',['../d2/de8/group__core__array.html#ga14cdedf2933367eb9395ec16798af994',1,'cv']]],
+  ['regkinds_4',['RegKinds',['../d6/df9/classcv_1_1ml_1_1LogisticRegression.html#ac3b362508385fbbeffac160e686d9c86',1,'cv::ml::LogisticRegression']]],
+  ['renderingproperties_5',['RenderingProperties',['../dc/d5c/group__viz__widget.html#gae4df8152c2d8639b915eccd0bb90f8ac',1,'cv::viz']]],
+  ['rendermode_6',['RenderMode',['../d8/db4/namespacecv_1_1viz3d.html#a058338adb51e335f1a42138ae39d83d0',1,'cv::viz3d']]],
+  ['rendermodes_7',['RenderModes',['../d2/d3c/group__core__opengl.html#gaf53526c205a92260f356fe6589460aab',1,'cv::ogl']]],
+  ['representationvalues_8',['RepresentationValues',['../dc/d5c/group__viz__widget.html#ga4b33d8c74317eb777b20accb8fe2ce4c',1,'cv::viz']]],
+  ['resolution_9',['Resolution',['../d4/d95/structcv_1_1gapi_1_1oak_1_1ColorCameraParams.html#a10e133c225981f9e3649dd652e723d53',1,'cv::gapi::oak::ColorCameraParams']]],
+  ['retrievalmodes_10',['RetrievalModes',['../d3/dc0/group__imgproc__shape.html#ga819779b9857cc2f8601e6526a3a5bc71',1,'cv']]],
+  ['rgbdnormalsmethod_11',['RgbdNormalsMethod',['../d1/d85/classcv_1_1RgbdNormals.html#a0d1a2cf1002c2217cb152b5e90323513',1,'cv::RgbdNormals']]],
+  ['rgbdplanemethod_12',['RgbdPlaneMethod',['../d6/dfa/group__ptcloud__rgbd.html#ga0ed971e04df96090db4ed7395089fc50',1,'cv']]],
+  ['robotworldhandeyecalibrationmethod_13',['RobotWorldHandEyeCalibrationMethod',['../d4/d93/group__calib.html#ga7874b7e33b597c56994974a7ee532285',1,'cv']]],
+  ['rotateflags_14',['RotateFlags',['../d2/de8/group__core__array.html#ga6f45d55c0b1cc9d97f5353a7c8a7aac2',1,'cv']]],
+  ['rulesoption_15',['RulesOption',['../d9/d29/namespacecv_1_1ximgproc.html#a341b198401a7ad09481b19cc9dc3908f',1,'cv::ximgproc']]]
+];

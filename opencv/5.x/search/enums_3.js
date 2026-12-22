@@ -1,0 +1,21 @@
+var searchData=
+[
+  ['datalayout_0',['DataLayout',['../dc/d84/group__core__basic.html#ga294b6ad3bb4c238e5d9f71a034adb211',1,'cv']]],
+  ['datasettype_1',['datasetType',['../d9/de0/group__datasets__hpe.html#ga570cd866657e421a9d34fd891214cdac',1,'cv::datasets']]],
+  ['decoder_5fmode_2',['decoder_mode',['../d8/df2/group__text__recognize.html#gac013d7b1a6a1b7d739b89474c20ec086',1,'cv::text']]],
+  ['decomptypes_3',['DecompTypes',['../d2/de8/group__core__array.html#gaaf9ea5dcc392d5ae04eacb9920b9674c',1,'cv']]],
+  ['deinterlacemode_4',['DeinterlaceMode',['../d0/d61/group__cudacodec.html#ga6c02a3afe6fcceabf1b1dc644596583c',1,'cv::cudacodec']]],
+  ['demosaictypes_5',['DemosaicTypes',['../db/d8c/group__cudaimgproc__color.html#gaa9e40b798350356f45667e609d5d82f9',1,'cv::cuda']]],
+  ['depthmask_6',['DepthMask',['../d2/d9e/classcv_1_1__OutputArray.html#a9aa5a028921acff4607a7a5bb370fc39',1,'cv::_OutputArray']]],
+  ['descriptorstorageformat_7',['DescriptorStorageFormat',['../dd/d41/classcv_1_1HOGDescriptor.html#a0931e149238b27ba63357cbde12dcf1a',1,'cv::HOGDescriptor']]],
+  ['detectortype_8',['DetectorType',['../df/d74/classcv_1_1FastFeatureDetector.html#a4654f6fb0aa4b8e9123b223bfa0e2a08',1,'cv::FastFeatureDetector']]],
+  ['dftflags_9',['DftFlags',['../d2/de8/group__core__array.html#gaf4dde112b483b38175621befedda1f1c',1,'cv']]],
+  ['distance_10',['Distance',['../dc/daa/classcv_1_1ANNIndex.html#af48eb2f16afd8ebd8c01b40d75354a99',1,'cv::ANNIndex']]],
+  ['distancefunction_11',['DistanceFunction',['../d0/d74/classcv_1_1xfeatures2d_1_1PCTSignatures.html#afbfb1e721fa42ab53fe6cd733a51af9c',1,'cv::xfeatures2d::PCTSignatures']]],
+  ['distancetransformlabeltypes_12',['DistanceTransformLabelTypes',['../d7/d1b/group__imgproc__misc.html#ga3fe343d63844c40318ee627bd1c1c42f',1,'cv']]],
+  ['distancetransformmasks_13',['DistanceTransformMasks',['../d7/d1b/group__imgproc__misc.html#gaaa68392323ccf7fad87570e41259b497',1,'cv']]],
+  ['distancetype_14',['DistanceType',['../dd/d55/group__ccm.html#ga16844d1f354b6c5f101c7011efdf2e72',1,'cv::ccm']]],
+  ['distancetypes_15',['DistanceTypes',['../d9/ded/group__geometry__shape.html#gaa2bfbebbc5c320526897996aafa1d8eb',1,'cv']]],
+  ['distype_16',['DisType',['../da/d09/classcv_1_1FaceRecognizerSF.html#a6501674e36c7283491db853ed6599b58',1,'cv::FaceRecognizerSF']]],
+  ['drawmatchesflags_17',['DrawMatchesFlags',['../d7/dac/group__features__draw.html#ga2c2ede79cd5141534ae70a3fd9f324c8',1,'cv']]]
+];
